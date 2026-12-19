@@ -2,7 +2,7 @@ name: Vue Doctor
 
 on:
   pull_request:
-    branches: [main]
+    branches: [master]
 
 permissions:
   contents: read

@@ -8,6 +8,8 @@ export default defineNuxtConfig({
     "@nuxt/hints",
     "@nuxt/test-utils/module",
     "nuxt-svgo-loader",
+    "@vueuse/nuxt/module",
+    "@nuxt/devtools",
   ],
   svgoLoader: {
     svgoConfig: {
