@@ -56,7 +56,6 @@ defineExpose({ isOpen });
             :key="item.to"
             :to="item.to"
             :aria-current="route.path === item.to ? 'page' : undefined"
-            @click="closeMenu()"
           >
             {{ item.label }}
           </NavigationMenu>
@@ -68,7 +67,6 @@ defineExpose({ isOpen });
         :aria-current="route.path === nav.contact.to ? 'page' : undefined"
         class="max-md:hidden min-w-19"
         intent="primary"
-        @click="closeMenu()"
         >{{ nav.contact.label }}</BaseButton
       >
       <button
