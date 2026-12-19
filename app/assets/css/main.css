@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neutral-950: #000000;
+  --color-neutral-50: #fafafa;
+  --color-neutral-0: #ffffff;
+  --color-teal-950: #002529;
+  --color-teal-900: #012f34;
+  --color-teal-850: #004047;
+  --color-teal-800: #014e56;
+  --color-teal-700: #2c6269;
+  --color-teal-400: #79c8c7;
+  --color-rose-500: #ff7f7f;
+  --color-cyan-100: #c4fffe;
+  --font-livvic: "Livvic", sans-serif;
+  --spacing: 0.5rem;
+  /* Text Preset 1 */
+  --text-preset-1: 6.25rem;
+  --text-preset-1--line-height: 100%;
+  --text-preset-1--font-weight: 700;
+  /* Text Preset 2 */
+  --text-preset-2: 4rem;
+  --text-preset-2--line-height: 115%;
+  --text-preset-2--font-weight: 700;
+  /* Text Preset 3 */
+  --text-preset-3: 3rem;
+  --text-preset-3--line-height: 100%;
+  --text-preset-3--font-weight: 700;
+  /* Text Preset 4 */
+  --text-preset-4: 2.5rem;
+  --text-preset-4--line-height: 100%;
+  --text-preset-4--font-weight: 700;
+  /* Text Preset 5 */
+  --text-preset-5: 2rem;
+  --text-preset-5--line-height: 100%;
+  --text-preset-5--font-weight: 700;
+  /* Text Preset 6 (Bold) */
+  --text-preset-6-bold: 1.125rem;
+  --text-preset-6-bold--line-height: 155%;
+  --text-preset-6-bold--font-weight: 700;
+  /* Text Preset 6 (SemiBold) */
+  --text-preset-6-semibold: 1.125rem;
+  --text-preset-6-semibold--line-height: 155%;
+  --text-preset-6-semibold--font-weight: 600;
+  /* Text Preset 7 (SemiBold) */
+  --text-preset-7-semibold: 0.9375rem;
+  --text-preset-7-semibold--line-height: 186%;
+  --text-preset-7-semibold--font-weight: 600;
+  /* Text Preset 7 (Medium) */
+  --text-preset-7-medium: 0.9375rem;
+  --text-preset-7-medium--line-height: 166%;
+  --text-preset-7-medium--font-weight: 500;
+  /* Text Preset 8 */
+  --text-preset-8: 0.8125rem;
+  --text-preset-8--line-height: 140%;
+  --text-preset-8--font-weight: 500;
+}
+
+@utility content-grid {
+  --padding-inline: clamp(1.5rem, 0.546rem + 4.071vw, 2.5rem);
+  --content-max-width: 69.375rem;
+  --breakout-max-width: 90rem;
+  --breakout-size: calc(
+    (var(--breakout-max-width) - var(--content-max-width)) / 2
+  );
+
+  display: grid;
+  grid-template-columns:
+    [full-width-start] minmax(var(--padding-inline), 1fr)
+    [breakout-start] minmax(0, var(--breakout-size))
+    [content-start] min(
+      100% - (var(--padding-inline) * 2),
+      var(--content-max-width)
+    )
+    [content-end]
+    minmax(0, var(--breakout-size)) [breakout-end]
+    minmax(var(--padding-inline), 1fr) [full-width-end];
+
+  & > :not(.breakout, .full-width),
+  .full-width > :not(.breakout, .full-width) {
+    grid-column: content;
+  }
+
+  & > .breakout {
+    grid-column: breakout;
+  }
+
+  & > .full-width {
+    grid-column: full-width;
+  }
+}
