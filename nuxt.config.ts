@@ -1,0 +1,6 @@
+// https://nuxt.com/docs/api/configuration/nuxt-config
+export default defineNuxtConfig({
+  modules: ['@nuxt/a11y', '@nuxt/eslint', '@nuxt/fonts', '@nuxt/hints', '@nuxt/test-utils/module', 'nuxt-svgo-loader'],
+  compatibilityDate: '2025-07-15',
+  devtools: { enabled: true }
+})
