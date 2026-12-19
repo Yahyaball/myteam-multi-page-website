@@ -12,7 +12,6 @@ async function mountHeader() {
 describe("BaseHeader", () => {
   beforeEach(() => {
     vi.clearAllMocks();
-    document.body.innerHTML = "";
     window.happyDOM.setViewport({ width: 375, height: 567 });
   });
   it("exposes the toggle button with correct accessible state when closed", async () => {
