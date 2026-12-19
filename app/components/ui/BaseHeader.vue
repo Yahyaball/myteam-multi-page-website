@@ -84,9 +84,9 @@ defineExpose({ isOpen });
     <Transition name="mobile-menu">
       <div
         v-if="isOpen"
-        class="fixed h-dvh w-full max-w-[15.9375rem] bg-teal-700 right-0 flex justify-center py-7 z-20 md:hidden top-0"
+        class="isolate fixed h-dvh w-full max-w-[15.9375rem] bg-teal-700 right-0 flex justify-center py-7 z-20 md:hidden top-0"
       >
-        <div class="w-25.75 flex flex-col gap-5 items-end">
+        <div class="w-25.75 flex flex-col gap-5 items-end z-20">
           <button
             type="button"
             aria-label="Close navigation menu"
@@ -125,6 +125,10 @@ defineExpose({ isOpen });
             >
           </div>
         </div>
+        <SvgoIcon
+          name="icon:bg-pattern-about-1-mobile-nav-1"
+          class="absolute w-25 bottom-0 -right-12.5"
+        />
       </div>
     </Transition>
     <Transition name="overlay">
