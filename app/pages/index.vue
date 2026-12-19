@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import HomeIntro from "~/sections/home/HomeIntro.vue";
+
 definePageMeta({
   navLabel: "Home",
   navGroup: "primary",
@@ -7,5 +9,5 @@ definePageMeta({
 </script>
 
 <template>
-  <h1>Home</h1>
+  <HomeIntro />
 </template>

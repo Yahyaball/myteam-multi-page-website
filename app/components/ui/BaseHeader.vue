@@ -84,7 +84,7 @@ defineExpose({ isOpen });
     <Transition name="mobile-menu">
       <div
         v-if="isOpen"
-        class="fixed h-dvh w-full max-w-[15.9375rem] bg-teal-700 right-0 flex justify-center py-7 z-10 md:hidden"
+        class="fixed h-dvh w-full max-w-[15.9375rem] bg-teal-700 right-0 flex justify-center py-7 z-20 md:hidden top-0"
       >
         <div class="w-25.75 flex flex-col gap-5 items-end">
           <button
@@ -130,7 +130,7 @@ defineExpose({ isOpen });
     <Transition name="overlay">
       <div
         v-if="isOpen"
-        class="fixed inset-0 bg-neutral-950/50 z-0 md:hidden"
+        class="fixed inset-0 bg-neutral-950/50 z-10 md:hidden"
         @click="closeMenu()"
       />
     </Transition>
