@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import GetStarted from "~/components/sections/GetStarted.vue";
+import BaseFooter from "~/components/ui/BaseFooter.vue";
 import BaseHeader from "~/components/ui/BaseHeader.vue";
 
 const isOpen = useTemplateRef<{ isOpen: boolean }>("header");
@@ -18,6 +19,7 @@ const route = useRoute();
       </main>
       <footer>
         <GetStarted v-if="route.path !== nav.contact?.to" />
+        <BaseFooter />
       </footer>
     </div>
   </div>
