@@ -1,4 +1,5 @@
 import tailwindcss from "@tailwindcss/vite";
+import { fileURLToPath } from "node:url";
 
 export default defineNuxtConfig({
   modules: [
@@ -10,7 +11,11 @@ export default defineNuxtConfig({
     "nuxt-svgo-loader",
     "@vueuse/nuxt/module",
     "@nuxt/devtools",
+    "@nuxt/image",
   ],
+  image: {
+    dir: fileURLToPath(new URL("./app/assets/images", import.meta.url)),
+  },
   svgoLoader: {
     svgoConfig: {
       plugins: [
