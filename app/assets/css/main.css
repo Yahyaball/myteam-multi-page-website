@@ -1,19 +1,44 @@
 @import "tailwindcss";
+/* prettier-ignore */
+@plugin "tailwind-clamp" {
+  minSize: 23.4375rem;
+  maxSize: 48rem;
+}
 
 @theme {
-  --color-neutral-950: #000000;
-  --color-neutral-50: #fafafa;
-  --color-neutral-0: #ffffff;
-  --color-teal-950: #002529;
-  --color-teal-900: #012f34;
-  --color-teal-850: #004047;
-  --color-teal-800: #014e56;
-  --color-teal-700: #2c6269;
-  --color-teal-400: #79c8c7;
-  --color-rose-500: #ff7f7f;
-  --color-cyan-100: #c4fffe;
+  --color-surface-950: #000000;
+  --color-surface-50: #fafafa;
+  --color-surface-0: #ffffff;
+  --color-brand-950: #002529;
+  --color-brand-900: #012f34;
+  --color-brand-850: #004047;
+  --color-brand-800: #014e56;
+  --color-brand-700: #2c6269;
+  --color-brand-400: #79c8c7;
+  --color-accent-500: #ff7f7f;
+  --color-highlight-100: #c4fffe;
   --font-livvic: "Livvic", sans-serif;
+  --clamp-header-pt: 3rem, 4.063rem;
+  --clamp-home-intro-min-h: 25.438rem, 29.75rem;
+  --clamp-intro-mt: 5rem, 7.188rem;
+  --clamp-home-intro-gap: 1rem, 1.5rem;
+  --clamp-home-manage-pt: 3.6875rem, 6.25rem;
+  --clamp-home-manage-pb: 2.625rem, 6.375rem;
+  --clamp-home-manage-gap: 3.5rem, 3.75rem;
+  --clamp-home-manage-h2: 15rem, 27.8125rem;
   --spacing: 0.5rem;
+  --container-mobile-nav: 15.9375rem;
+  --container-main: 35.8125rem;
+  --spacing-header-pt: var(--clamp-header-pt);
+  --spacing-header-pt-desktop: 4.5625rem;
+  --spacing-home-intro-min-h: var(--clamp-home-intro-min-h);
+  --spacing-intro-mt: var(--clamp-intro-mt);
+  --spacing-intro-mt-desktop: 8.3125rem;
+  --spacing-home-intro-gap: var(--clamp-home-intro-gap);
+  --spacing-home-manage-pt: var(--clamp-home-manage-pt);
+  --spacing-home-manage-pb: var(--clamp-home-manage-pb);
+  --spacing-home-manage-gap: var(--clamp-home-manage-gap);
+  --spacing-home-manage-h2: var(--clamp-home-manage-h2);
   /* Text Preset 1 */
   --text-preset-1: 6.25rem;
   --text-preset-1--line-height: 100%;
@@ -56,6 +81,14 @@
   --text-preset-8--font-weight: 500;
 }
 
+@utility grid-cols-hero {
+  grid-template-columns: minmax(0, 635px) minmax(0, 445px);
+}
+
+@utility grid-cols-manage {
+  grid-template-columns: minmax(0, 445px) minmax(0, 541px);
+}
+
 @utility content-grid {
   --padding-inline: clamp(1.5rem, 0.546rem + 4.071vw, 2.5rem);
   --content-max-width: 69.375rem;
@@ -88,4 +121,20 @@
   & > .full-width {
     grid-column: full-width;
   }
+}
+
+@utility grid-right-* {
+  right: calc((--value(number) * var(--spacing)) - var(--padding-inline));
+}
+
+@utility -grid-right-* {
+  right: calc((--value(number) * var(--spacing) * -1) - var(--padding-inline));
+}
+
+@utility grid-left-* {
+  left: calc((--value(number) * var(--spacing)) - var(--padding-inline));
+}
+
+@utility -grid-left-* {
+  left: calc((--value(number) * var(--spacing) * -1) - var(--padding-inline));
 }

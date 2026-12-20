@@ -1,7 +1,7 @@
 <script setup lang="ts">
 useHead({
   bodyAttrs: {
-    class: "bg-teal-800 text-neutral-0 font-livvic",
+    class: "bg-brand-800 text-surface-0 font-livvic",
   },
 });
 </script>

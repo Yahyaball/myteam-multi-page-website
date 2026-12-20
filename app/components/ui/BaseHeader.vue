@@ -56,7 +56,6 @@ defineExpose({ isOpen });
             :key="item.to"
             :to="item.to"
             :aria-current="route.path === item.to ? 'page' : undefined"
-            @click="closeMenu()"
           >
             {{ item.label }}
           </NavigationMenu>
@@ -68,7 +67,6 @@ defineExpose({ isOpen });
         :aria-current="route.path === nav.contact.to ? 'page' : undefined"
         class="max-md:hidden min-w-19"
         intent="primary"
-        @click="closeMenu()"
         >{{ nav.contact.label }}</BaseButton
       >
       <button
@@ -86,20 +84,16 @@ defineExpose({ isOpen });
     <Transition name="mobile-menu">
       <div
         v-if="isOpen"
-        class="fixed h-dvh w-full max-w-[15.9375rem] bg-teal-700 right-0 flex justify-center py-7 z-10 md:hidden"
+        class="isolate fixed h-dvh w-full max-w-mobile-nav bg-brand-700 right-0 flex justify-center py-7 z-20 md:hidden top-0"
       >
-        <div class="w-25.75 flex flex-col gap-5 items-end">
+        <div class="w-25.75 flex flex-col gap-5 items-end z-20">
           <button
             type="button"
             aria-label="Close navigation menu"
-            class="cursor-pointer"
+            class="cursor-pointer size-4 flex justify-end items-start"
             @click="closeMenu({ restoreFocus: true })"
           >
-            <SvgoIcon
-              name="icon:icon-close"
-              aria-hidden="true"
-              class="w-[1.01625rem]"
-            />
+            <SvgoIcon name="icon:icon-close" aria-hidden="true" class="w-2" />
           </button>
           <div class="flex flex-col gap-4 w-full">
             <nav
@@ -127,12 +121,16 @@ defineExpose({ isOpen });
             >
           </div>
         </div>
+        <SvgoIcon
+          name="icon:bg-pattern-about-1-mobile-nav-1"
+          class="absolute w-25 bottom-0 -right-12.5"
+        />
       </div>
     </Transition>
     <Transition name="overlay">
       <div
         v-if="isOpen"
-        class="fixed inset-0 bg-neutral-950/50 z-0 md:hidden"
+        class="fixed inset-0 bg-surface-950/50 z-10 md:hidden"
         @click="closeMenu()"
       />
     </Transition>

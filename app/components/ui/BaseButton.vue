@@ -8,9 +8,9 @@ const button = tv({
   variants: {
     intent: {
       primary:
-        "text-neutral-0 ring-neutral-0 hover:bg-neutral-0 hover:text-teal-950",
+        "text-surface-0 ring-surface-0 hover:bg-surface-0 hover:text-brand-950",
       secondary:
-        "text-teal-900 ring-teal-900 hover:bg-teal-900 hover:text-neutral-0",
+        "text-brand-900 ring-brand-900 hover:bg-brand-900 hover:text-surface-0",
     },
   },
   defaultVariants: {

@@ -6,9 +6,11 @@ const isOpen = useTemplateRef<{ isOpen: boolean }>("header");
 
 <template>
   <div>
-    <BaseHeader ref="header" />
-    <div class="contents" :inert="isOpen?.isOpen">
-      <slot />
+    <div class="pt-header-pt lg:pt-header-pt-desktop">
+      <BaseHeader ref="header" />
     </div>
+    <main class="contents" :inert="isOpen?.isOpen">
+      <slot />
+    </main>
   </div>
 </template>
