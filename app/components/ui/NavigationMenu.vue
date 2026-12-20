@@ -18,7 +18,7 @@ const componentTag = computed(() => {
     :is="componentTag"
     :to="to"
     :href="href"
-    class="text-preset-6-semibold lowercase cursor-pointer hover:text-rose-500 transition-colors"
+    class="text-preset-6-semibold lowercase cursor-pointer hover:text-accent-500 transition-colors"
   >
     <slot />
   </component>
