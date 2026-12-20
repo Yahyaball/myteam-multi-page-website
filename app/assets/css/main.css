@@ -22,6 +22,10 @@
   --clamp-home-intro-min-h: 25.438rem, 29.75rem;
   --clamp-intro-mt: 5rem, 7.188rem;
   --clamp-home-intro-gap: 1rem, 1.5rem;
+  --clamp-home-manage-pt: 3.6875rem, 6.25rem;
+  --clamp-home-manage-pb: 2.625rem, 6.375rem;
+  --clamp-home-manage-gap: 3.5rem, 3.75rem;
+  --clamp-home-manage-h2: 15rem, 27.8125rem;
   --spacing: 0.5rem;
   --container-mobile-nav: 15.9375rem;
   --container-main: 35.8125rem;
@@ -31,6 +35,10 @@
   --spacing-intro-mt: var(--clamp-intro-mt);
   --spacing-intro-mt-desktop: 8.3125rem;
   --spacing-home-intro-gap: var(--clamp-home-intro-gap);
+  --spacing-home-manage-pt: var(--clamp-home-manage-pt);
+  --spacing-home-manage-pb: var(--clamp-home-manage-pb);
+  --spacing-home-manage-gap: var(--clamp-home-manage-gap);
+  --spacing-home-manage-h2: var(--clamp-home-manage-h2);
   /* Text Preset 1 */
   --text-preset-1: 6.25rem;
   --text-preset-1--line-height: 100%;
@@ -77,6 +85,10 @@
   grid-template-columns: minmax(0, 635px) minmax(0, 445px);
 }
 
+@utility grid-cols-manage {
+  grid-template-columns: minmax(0, 445px) minmax(0, 541px);
+}
+
 @utility content-grid {
   --padding-inline: clamp(1.5rem, 0.546rem + 4.071vw, 2.5rem);
   --content-max-width: 69.375rem;
@@ -109,4 +121,20 @@
   & > .full-width {
     grid-column: full-width;
   }
+}
+
+@utility grid-right-* {
+  right: calc((--value(number) * var(--spacing)) - var(--padding-inline));
+}
+
+@utility -grid-right-* {
+  right: calc((--value(number) * var(--spacing) * -1) - var(--padding-inline));
+}
+
+@utility grid-left-* {
+  left: calc((--value(number) * var(--spacing)) - var(--padding-inline));
+}
+
+@utility -grid-left-* {
+  left: calc((--value(number) * var(--spacing) * -1) - var(--padding-inline));
 }

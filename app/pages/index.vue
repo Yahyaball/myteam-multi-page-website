@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import HomeIntro from "~/sections/home/HomeIntro.vue";
+import HomeIntro from "~/components/sections/home/HomeIntro.vue";
+import HomeManage from "~/components/sections/home/HomeManage.vue";
 
 definePageMeta({
   navLabel: "Home",
@@ -9,5 +10,8 @@ definePageMeta({
 </script>
 
 <template>
-  <HomeIntro />
+  <div>
+    <HomeIntro />
+    <HomeManage />
+  </div>
 </template>
