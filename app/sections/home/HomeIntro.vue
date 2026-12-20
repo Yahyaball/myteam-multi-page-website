@@ -1,14 +1,14 @@
 <template>
   <section
-    class="relative isolate content-grid justify-items-center min-h-[clamp(25.438rem,21.323rem+17.557vw,29.75rem)] mt-[clamp(5rem,2.913rem+8.906vw,7.188rem)] lg:min-h-56.25 lg:mt-[8.3125rem]"
+    class="relative isolate content-grid justify-items-center min-h-home-intro-min-h mt-intro-mt lg:min-h-56.25 lg:mt-intro-mt-desktop"
   >
     <div
-      class="grid auto-rows-min gap-[clamp(1rem,0.523rem+2.036vw,1.5rem)] text-center items-center max-w-[35.8125rem] lg:grid-cols-[minmax(0,635px)_minmax(0,445px)] lg:max-w-none lg:text-start lg:gap-4 lg:items-start"
+      class="grid auto-rows-min gap-home-intro-gap text-center items-center max-w-main lg:grid-cols-hero lg:max-w-none lg:text-start lg:gap-4 lg:items-start"
     >
       <!-- prettier-ignore -->
       <h1 class="text-preset-4 md:text-preset-2 lg:text-preset-1 lg:min-h-25">
         Find the <br>
-        best <strong class="text-rose-500">talent</strong>
+        best <strong class="text-accent-500">talent</strong>
       </h1>
       <div class="flex flex-col-reverse justify-between lg:min-h-24.5">
         <p class="text-preset-7-semibold lg:text-preset-6-semibold">
@@ -16,7 +16,7 @@
           hard. Most companies aren’t tapping into the abundance of global
           talent. We’re about to change that.
         </p>
-        <div class="hidden lg:block h-0.5 w-6.25 bg-cyan-100" />
+        <div class="hidden lg:block h-0.5 w-6.25 bg-highlight-100" />
       </div>
     </div>
     <SvgoIcon

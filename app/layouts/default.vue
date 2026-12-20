@@ -6,7 +6,7 @@ const isOpen = useTemplateRef<{ isOpen: boolean }>("header");
 
 <template>
   <div>
-    <div class="pt-[clamp(3rem,1.986rem+4.326vw,4.063rem)] lg:pt-[4.5625rem]">
+    <div class="pt-header-pt lg:pt-header-pt-desktop">
       <BaseHeader ref="header" />
     </div>
     <main class="contents" :inert="isOpen?.isOpen">
