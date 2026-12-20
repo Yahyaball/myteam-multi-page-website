@@ -1,7 +1,10 @@
 <script setup lang="ts">
+import GetStarted from "~/components/sections/GetStarted.vue";
 import BaseHeader from "~/components/ui/BaseHeader.vue";
 
 const isOpen = useTemplateRef<{ isOpen: boolean }>("header");
+const nav = useNavRoutes();
+const route = useRoute();
 </script>
 
 <template>
@@ -9,8 +12,13 @@ const isOpen = useTemplateRef<{ isOpen: boolean }>("header");
     <div class="pt-header-pt lg:pt-header-pt-desktop">
       <BaseHeader ref="header" />
     </div>
-    <main class="contents" :inert="isOpen?.isOpen">
-      <slot />
-    </main>
+    <div class="contents" :inert="isOpen?.isOpen">
+      <main>
+        <slot />
+      </main>
+      <footer>
+        <GetStarted v-if="route.path !== nav.contact?.to" />
+      </footer>
+    </div>
   </div>
 </template>

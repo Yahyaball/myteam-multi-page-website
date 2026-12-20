@@ -28,6 +28,8 @@
   --clamp-home-manage-h2: 15rem, 27.8125rem;
   --clamp-home-testimonial-pt: 8.75rem, 6.1875rem;
   --clamp-home-testimonial-pb: 9.5rem, 6.125rem;
+  --clamp-home-testimonial-pb: 9.5rem, 6.125rem;
+  --clamp-footer-contact-py: 5.3125rem, 4.875rem;
   --spacing: 0.5rem;
   --container-mobile-nav: 15.9375rem;
   --container-main: 35.8125rem;
@@ -43,6 +45,7 @@
   --spacing-home-manage-h2: var(--clamp-home-manage-h2);
   --spacing-home-testimonial-pt: var(--clamp-home-testimonial-pt);
   --spacing-home-testimonial-pb: var(--clamp-home-testimonial-pb);
+  --spacing-footer-contact-py: var(--clamp-footer-contact-py);
   /* Text Preset 1 */
   --text-preset-1: 6.25rem;
   --text-preset-1--line-height: 100%;
