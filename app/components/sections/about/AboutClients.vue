@@ -27,6 +27,7 @@ import { CLIENTS } from "~/constants/clients";
     <SvgoIcon
       name="icon:bg-pattern-about-4"
       class="absolute breakout -z-10 -grid-left-12.5 -top-12.5 w-25 md:grid-left-0 lg:top-0 pointer-events-none"
+      aria-hidden="true"
     />
   </section>
 </template>
