@@ -20,6 +20,7 @@
   --font-livvic: "Livvic", sans-serif;
   --clamp-header-pt: 3rem, 4.063rem;
   --clamp-home-intro-min-h: 25.438rem, 29.75rem;
+  --clamp-about-intro-min-h: 22.5rem, 20.75rem;
   --clamp-intro-mt: 5rem, 7.188rem;
   --clamp-home-intro-gap: 1rem, 1.5rem;
   --clamp-home-manage-pt: 3.6875rem, 6.25rem;
@@ -34,9 +35,11 @@
   --spacing: 0.5rem;
   --container-mobile-nav: 15.9375rem;
   --container-main: 35.8125rem;
+  --container-about-intro: 28.5625rem;
   --spacing-header-pt: var(--clamp-header-pt);
   --spacing-header-pt-desktop: 4.5625rem;
   --spacing-home-intro-min-h: var(--clamp-home-intro-min-h);
+  --spacing-about-intro-min-h: var(--clamp-about-intro-min-h);
   --spacing-intro-mt: var(--clamp-intro-mt);
   --spacing-intro-mt-desktop: 8.3125rem;
   --spacing-home-intro-gap: var(--clamp-home-intro-gap);
@@ -92,6 +95,10 @@
 
 @utility grid-cols-hero {
   grid-template-columns: minmax(0, 635px) minmax(0, 445px);
+}
+
+@utility grid-cols-about {
+  grid-template-columns: minmax(0, 350px) minmax(0, 730px);
 }
 
 @utility grid-cols-manage {

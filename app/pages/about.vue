@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import AboutIntro from "~/components/sections/about/AboutIntro.vue";
+
 definePageMeta({
   navLabel: "About",
   navGroup: "primary",
@@ -7,5 +9,5 @@ definePageMeta({
 </script>
 
 <template>
-  <h1>About</h1>
+  <AboutIntro />
 </template>
