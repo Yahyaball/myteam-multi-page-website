@@ -31,6 +31,8 @@
   --clamp-home-testimonial-pb: 9.5rem, 6.125rem;
   --clamp-about-intro-min-h: 22.5rem, 20.75rem;
   --clamp-about-directors-py: 5.5rem, 6.25rem;
+  --clamp-about-client-py: 5.625rem, 6.25rem;
+  --clamp-about-client-gap: 4rem, 3rem;
   --clamp-footer-contact-py: 5.3125rem, 4.875rem;
   --clamp-footer-py: 4rem, 3.34375rem;
   --clamp-grid-directors: 1.5rem, 3rem;
@@ -52,6 +54,8 @@
   --spacing-home-testimonial-pb: var(--clamp-home-testimonial-pb);
   --spacing-about-intro-min-h: var(--clamp-about-intro-min-h);
   --spacing-about-directors-py: var(--clamp-about-directors-py);
+  --spacing-about-client-py: var(--clamp-about-client-py);
+  --spacing-about-client-gap: var(--clamp-about-client-gap);
   --spacing-footer-contact-py: var(--clamp-footer-contact-py);
   --spacing-footer-py: var(--clamp-footer-py);
   --spacing-grid-directors: var(--clamp-grid-directors);
