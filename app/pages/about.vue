@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import AboutDirectors from "~/components/sections/about/AboutDirectors.vue";
 import AboutIntro from "~/components/sections/about/AboutIntro.vue";
 
 definePageMeta({
@@ -9,5 +10,8 @@ definePageMeta({
 </script>
 
 <template>
-  <AboutIntro />
+  <div>
+    <AboutIntro />
+    <AboutDirectors />
+  </div>
 </template>
