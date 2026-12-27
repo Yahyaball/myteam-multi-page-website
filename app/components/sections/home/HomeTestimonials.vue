@@ -35,8 +35,10 @@ import { TESTIMONIALS } from "~/constants/testimonials";
                 :src="testimonial.avatar"
                 :alt="`Portrait of ${testimonial.name}`"
                 format="jpg"
+                width="62"
+                height="62"
                 sizes="62px"
-                class="rounded-full outline-2 outline-brand-400"
+                class="size-7.75 rounded-full outline-2 outline-brand-400"
               />
             </figcaption>
           </figure>
