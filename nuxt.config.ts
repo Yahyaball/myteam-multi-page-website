@@ -2,6 +2,14 @@ import tailwindcss from "@tailwindcss/vite";
 import { fileURLToPath } from "node:url";
 
 export default defineNuxtConfig({
+  app: {
+    head: {
+      title: "myteam",
+      htmlAttrs: {
+        lang: "en",
+      },
+    },
+  },
   modules: [
     "@nuxt/a11y",
     "@nuxt/eslint",
