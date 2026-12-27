@@ -12,6 +12,8 @@ export default defineNuxtConfig({
     "@vueuse/nuxt/module",
     "@nuxt/devtools",
     "@nuxt/image",
+    "@vee-validate/nuxt",
+    "nuxt-zod",
   ],
   image: {
     dir: fileURLToPath(new URL("./app/assets/images", import.meta.url)),

@@ -8,9 +8,9 @@ import { DIRECTORS } from "~/constants/directors";
     class="relative isolate content-grid justify-items-center bg-brand-850 overflow-hidden"
   >
     <div
-      class="py-about-directors-py flex flex-col gap-6 max-w-main mx-auto w-full items-center lg:max-w-none"
+      class="py-about-directors-py flex flex-col gap-6 max-w-main mx-auto w-full items-center lg:max-w-none lg:py-17.5 lg:gap-8"
     >
-      <h2 class="text-preset-5">Meet the directors</h2>
+      <h2 class="text-preset-5 lg:text-preset-3">Meet the directors</h2>
       <ul
         class="w-full grid md:grid-cols-2 gap-y-grid-directors gap-x-1.25 lg:grid-cols-3 lg:gap-x-3.75"
       >

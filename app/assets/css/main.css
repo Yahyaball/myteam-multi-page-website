@@ -31,13 +31,20 @@
   --clamp-home-testimonial-pb: 9.5rem, 6.125rem;
   --clamp-about-intro-min-h: 22.5rem, 20.75rem;
   --clamp-about-directors-py: 5.5rem, 6.25rem;
+  --clamp-about-client-py: 5.625rem, 6.25rem;
+  --clamp-about-client-gap: 4rem, 3rem;
   --clamp-footer-contact-py: 5.3125rem, 4.875rem;
   --clamp-footer-py: 4rem, 3.34375rem;
   --clamp-grid-directors: 1.5rem, 3rem;
+  --clamp-contact-heading: 1rem, 0.5rem;
+  --clamp-contact-gap: 3.5rem, 4rem;
+  --clamp-contact-gap-top: 3.5rem, 2.5rem;
+  --clamp-contact-pb: 5.4375rem, 6.8125rem;
   --spacing: 0.5rem;
   --container-mobile-nav: 15.9375rem;
   --container-main: 35.8125rem;
   --container-about-intro: 28.5625rem;
+  --container-contact: 33.8125rem;
   --spacing-header-pt: var(--clamp-header-pt);
   --spacing-header-pt-desktop: 4.5625rem;
   --spacing-home-intro-min-h: var(--clamp-home-intro-min-h);
@@ -52,9 +59,16 @@
   --spacing-home-testimonial-pb: var(--clamp-home-testimonial-pb);
   --spacing-about-intro-min-h: var(--clamp-about-intro-min-h);
   --spacing-about-directors-py: var(--clamp-about-directors-py);
+  --spacing-about-client-py: var(--clamp-about-client-py);
+  --spacing-about-client-gap: var(--clamp-about-client-gap);
   --spacing-footer-contact-py: var(--clamp-footer-contact-py);
   --spacing-footer-py: var(--clamp-footer-py);
   --spacing-grid-directors: var(--clamp-grid-directors);
+  --spacing-contact-heading: var(--clamp-contact-heading);
+  --spacing-contact-gap: var(--clamp-contact-gap);
+  --spacing-contact-gap-top: var(--clamp-contact-gap-top);
+  --spacing-contact-pb: var(--clamp-contact-pb);
+  --text-2xs: 0.625rem;
   /* Text Preset 1 */
   --text-preset-1: 6.25rem;
   --text-preset-1--line-height: 100%;

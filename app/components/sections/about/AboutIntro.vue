@@ -19,6 +19,7 @@
     <SvgoIcon
       name="icon:bg-pattern-about-1-mobile-nav-1"
       class="absolute pointer-events-none breakout -z-10 -grid-right-12.5 -bottom-12.5 w-25 md:bottom-0"
+      aria-hidden="true"
     />
   </section>
 </template>
