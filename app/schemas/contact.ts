@@ -7,7 +7,7 @@ export const contactSchema = z.object({
       if (!iss.input) {
         return "This field is required";
       }
-      return "Enter a valid email";
+      return "Please use a valid email address";
     },
   }),
   company: z.string().min(1, "This field is required"),
