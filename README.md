@@ -1,22 +1,36 @@
-# Frontend Mentor - myteam website
+# Frontend Mentor - myteam multi-page website solution
 
-![Design preview for the myteam website coding challenge](./preview.jpg)
+![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
+![VueUse](https://img.shields.io/badge/vueuse-%2335495e.svg?style=for-the-badge&logo=vueuse&logoColor=%234FC08D)
+![Nuxt JS](https://img.shields.io/badge/Nuxt-%23002E3B.svg?style=for-the-badge&logo=nuxt&logoColor=#00DC82)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Zod](https://img.shields.io/badge/zod-%233068b7.svg?style=for-the-badge&logo=zod&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-%23252529.svg?style=for-the-badge&logo=vitest&logoColor=FCC72B)
+![Frontend Mentor](https://img.shields.io/badge/Frontend_Mentor-%233F54A3.svg?style=for-the-badge&logo=frontendmentor&logoColor=white)
 
-## Welcome! 👋
+This is a solution to the [myteam website challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/myteam-multipage-website-mxlEauvW). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
-Thanks for purchasing this premium Frontend Mentor coding challenge.
+## Table of contents
 
-[Frontend Mentor](https://www.frontendmentor.io) challenges help you improve your coding skills by building realistic projects. These premium challenges are perfect portfolio pieces, so please feel free to use what you create in your portfolio to show others.
+- [Overview](#overview)
+  - [The challenge](#the-challenge)
+  - [Screenshots](#screenshots)
+  - [Links](#links)
+- [My process](#my-process)
+  - [Built with](#built-with)
+  - [What I learned](#what-i-learned)
+  - [Testing](#testing)
+  - [Continued development](#continued-development)
+  - [Useful resources](#useful-resources)
+  - [AI Collaboration](#ai-collaboration)
+- [Author](#author)
 
-**To do this challenge, you need a solid understanding of HTML and CSS and a basic understanding of JavaScript.**
+## Overview
 
-## The challenge
+### The challenge
 
-Your challenge is to build out this multi-page website and get it looking as close to the design as possible.
-
-You can use any tools you like to help you complete the challenge. So if you've got something you'd like to practice, feel free to give it a go.
-
-Your users should be able to:
+Users should be able to:
 
 - View the optimal layout for each page depending on their device's screen size
 - See hover states for all interactive elements throughout the site
@@ -25,81 +39,187 @@ Your users should be able to:
   - The `Name`, `Email Address` or `Message` fields are empty should show "This field is required"
   - The `Email Address` is not formatted correctly should show "Please use a valid email address"
 
-### Want some support on the challenge?
+### Screenshots
 
-[Join our community](https://www.frontendmentor.io/community) and ask questions in the **#help** channel.
+| Device  | Viewport | Screenshot                                       |
+| ------- | -------- | ------------------------------------------------ |
+| Mobile  | 375px    | ![Mobile screenshot](./screenshots/mobile.png)   |
+| Tablet  | 768px    | ![Tablet screenshot](./screenshots/tablet.png)   |
+| Desktop | 1440px   | ![Desktop screenshot](./screenshots/desktop.png) |
 
-## Where to find everything
+### Links
 
-Your task is to build out the project to the design file provided. You can download the Figma design file on the platform. **Please be sure not to share it with anyone else.** The design download comes with a `README.md` file as well to help you get set up.
+- Solution URL: [Add solution URL here](https://github.com/Yahyaball/myteam-multi-page-website)
+- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
 
-All the required assets for this project are in the `/assets` folder. The assets are already exported for the correct screen size and optimized. Some images are reusable at multiple screen sizes. So if you don't see an image in a specific folder, it will typically be in another folder for that page.
+## My process
 
-The design system in the design file will give you more information about the various colors, fonts, and styles used in this project.
+### Built with
 
-## Using AI coding assistants
+- Semantic HTML5 with a Nuxt 4 file-based app structure (`app/pages`, `app/layouts`, `app/components`, `app/composables`, `app/constants`, `app/schemas`, `app/utils`)
+- [Nuxt 4](https://nuxt.com/) and [Vue 3](https://vuejs.org/) Composition API (`<script setup>`, `useTemplateRef`, `useId`)
+- [TypeScript](https://www.typescriptlang.org/) for typed props, schema inference, and constants
+- [Tailwind CSS 4](https://tailwindcss.com/) with CSS-first design tokens (`@theme`, `@utility`) and the [`tailwind-clamp`](https://www.npmjs.com/package/tailwind-clamp) plugin for fluid spacing/type pairs
+- Custom `content-grid` / breakout grid utility with named grid lines for full-bleed decorative SVGs
+- [`tailwind-variants`](https://tailwind-variants.org/) with a custom merge config for typography presets (`app/utils/tv.ts`)
+- [`@nuxt/image`](https://image.nuxt.com/) for responsive images
+- [`nuxt-svgo-loader`](https://github.com/demjay/nuxt-svgo-loader) with namespaced SVG icons (`?component`, `icon:*`) and SVGO `removeViewBox: false`
+- [`@nuxt/fonts`](https://fonts.nuxt.com/) for the Livvic font
+- [`@vee-validate/nuxt`](https://vee-validate.logaretm.com/v4/) + [`@vee-validate/zod`](https://github.com/logaretm/vee-validate/tree/main/packages/zod) + [Zod 4](https://zod.dev/) for form state and schema validation
+- [`@vueuse/nuxt`](https://vueuse.org/) for `useMediaQuery`
+- [`@nuxt/a11y`](https://nuxt.com/modules/a11y) and `NuxtRouteAnnouncer` for accessibility defaults
+- [`Vitest`](https://vitest.dev/) + [`@nuxt/test-utils`](https://nuxt.com/docs/4.x/getting-started/testing) + [`@vue/test-utils`](https://test-utils.vuejs.org/) + `happy-dom` for component tests
+- [`Playwright`](https://playwright.dev/) + `@nuxt/test-utils/playwright` for end-to-end tests against a production build
 
-We've included two files to help you if you're using AI coding assistants (like Claude, GitHub Copilot, Cursor, etc.) while working on this challenge:
+### What I learned
 
-- `AGENTS.md` - Contains detailed instructions for AI assistants on how to help you with this challenge. It's tailored to this challenge's difficulty level, so the AI will provide guidance appropriate to your learning stage—offering more support for beginner challenges and encouraging more independence on advanced ones.
-- `CLAUDE.md` - A pointer file that directs Claude-based tools to the AGENTS.md instructions.
+#### 1. Tailwind 4 `@theme` plus `tailwind-clamp` replaces a JS config
 
-**How to use them:** You don't need to do anything! These files are automatically detected by most AI coding tools. The AI will read them and adjust its behavior to be a better learning partner—guiding you toward solutions rather than just giving you the answers.
+Design tokens live in CSS. Fluid values are declared as a pair of sizes (mobile, desktop) through the `tailwind-clamp` plugin and exposed in the spacing namespace:
 
-**Note:** These files are designed to help you *learn*, not to do the work for you. The AI is instructed to ask questions, give hints, and explain concepts rather than writing complete solutions.
+```css
+@plugin "tailwind-clamp" {
+  minsize: 23.4375rem; /* 375px */
+  maxsize: 48rem; /* 768px */
+}
 
-## Building your project
+@theme {
+  --clamp-contact-gap: 3.5rem, 4rem;
+  --spacing-contact-gap: var(--clamp-contact-gap);
+}
+```
 
-Feel free to use any workflow that you feel comfortable with. Below is a suggested process, but do not feel like you need to follow these steps:
+That means components use normal-looking utilities like `gap-contact-gap` without hard-coded breakpoint jumps, while the typography presets (`--text-preset-*`) bundle size, line-height, and weight together.
 
-1. Separate the `starter-code` from the rest of this project and rename it to something meaningful for you. Initialize the codebase as a public repository on [GitHub](https://github.com/). Creating a repo will make it easier to share your code with the community if you need help. If you're not sure how to do this, [have a read-through of this Try Git resource](https://try.github.io/). **⚠️ IMPORTANT ⚠️: There are already a couple of `.gitignore` files in this project. Please do not remove them or change the content of the files. If you create a brand new project, please use the `.gitignore` files provided in your new codebase. This is to avoid the accidental upload of the Figma design file to GitHub. With these premium challenges, please be sure not to share the design file in your GitHub repo. Thanks!**
-2. Configure your repository to publish your code to a web address. This will also be useful if you need some help during a challenge as you can share the URL for your project with your repo URL. There are a number of ways to do this, and we provide some recommendations below.
-3. Look through the designs to start planning out how you'll tackle the project. This step is crucial to help you think ahead for CSS classes to create reusable styles.
-4. Before adding any styles, structure your content with HTML. Writing your HTML first can help focus your attention on creating well-structured content.
-5. Write out the base styles for your project, including general content styles, such as `font-family` and `font-size`.
-6. Start adding styles to the top of the page and work down. Only move on to the next section once you're happy you've completed the area you're working on.
+#### 2. One `content-grid` utility handles full-bleed decorations
 
-## Deploying your project
+Decorative background patterns need to escape the content column at every viewport. A named-line grid creates `full-width`, `breakout`, and `content` columns once:
 
-As mentioned above, there are many ways to host your project for free. Our recommended hosts are:
+```css
+@utility content-grid {
+  --padding-inline: clamp(1.5rem, 0.546rem + 4.071vw, 2.5rem);
+  display: grid;
+  grid-template-columns:
+    [full-width-start] minmax(var(--padding-inline), 1fr)
+    [breakout-start] minmax(0, var(--breakout-size))
+    [content-start] min(
+      100% - (var(--padding-inline) * 2),
+      var(--content-max-width)
+    )
+    [content-end]
+    ...;
+}
+```
 
-- [GitHub Pages](https://pages.github.com/)
-- [Vercel](https://vercel.com/)
-- [Netlify](https://www.netlify.com/)
+Children default to the content column; `.breakout` and `.full-width` opt into wider columns. Custom `grid-right-*`/`grid-left-*` utilities subtract the inline padding so SVG patterns align with the viewport edge.
 
-You can host your site using one of these solutions or any of our other trusted providers. [Read more about our recommended and trusted hosts](https://www.frontendmentor.io/guides/hosting-your-solution).
+#### 3. Navigation derived from route metadata stays in sync
 
-## Create a custom `README.md`
+Rather than maintaining a separate nav array, pages declare their navigation metadata and `useNavRoutes()` derives the links from `router.getRoutes()`:
 
-We strongly recommend overwriting this `README.md` with a custom one. We've provided a template inside the [`README-template.md`](./README-template.md) file in this starter code.
+```ts
+definePageMeta({
+  navLabel: "Contact us",
+  navGroup: "cta",
+  navOrder: 1,
+});
+```
 
-The template provides a guide for what to add. A custom `README` will help you explain your project and reflect on your learnings. Please feel free to edit our template as much as you like.
+The composable filters, groups, and sorts routes, so adding a page automatically adds it to the nav. `aria-current="page"` is set from the active route.
 
-Once you've added your information to the template, delete this file and rename the `README-template.md` file to `README.md`. That will make it show up as your repository's README file.
+#### 4. Accessible mobile menu needs focus and inert choreography
 
-## Submitting your solution
+The mobile drawer closes on route change, Escape, and viewport widening to `md`. Escape and the close button restore focus to the hamburger toggle after Vue flushes the DOM, and the page wrapper becomes `:inert` while the drawer is open so background content leaves the tab order. Transitions are gated behind `prefers-reduced-motion: no-preference`.
 
-Submit your solution on the platform for the rest of the community to see. Follow our ["Complete guide to submitting solutions"](https://www.frontendmentor.io/guides/how-to-submit-solutions) for tips on how to do this.
+#### 5. Dynamic `<component :is>` turns `v-model` into a component prop
 
-Remember, if you're looking for feedback on your solution, be sure to ask questions when submitting it. The more specific and detailed you are with your questions, the higher the chance you'll get valuable feedback from the community.
+In `FormField.vue` the input/textarea control is rendered with `<component :is="type === 'textarea' ? 'textarea' : 'input'" v-model="value">`. Because Vue sees a dynamic component, it compiles `v-model` as component v-model (`modelValue` prop + `update:modelValue` event), which a native `<input>` ignores. The form state updated through the separate `@input="handleChange"` handler, so validation passed while the visible DOM values stayed stale after `resetForm()`.
 
-**⚠️ IMPORTANT ⚠️: With these premium challenges, please be sure not to upload the design file to GitHub when you're submitting to the platform and sharing it around. If you've created a brand new project, the easiest way to do that is to copy across the `.gitignore` provided in this starter project.**
+Switching to one-way `:value="value"` plus the existing input handler fixed it. The regression test now asserts the actual DOM `element.value`, not just component state or attributes — the bug only showed up in the DOM value. The same test doubles as a reminder to verify a test fails when the bug is reintroduced.
 
-## Sharing your solution
+#### 6. Accessible validation is more than red text
 
-There are multiple places you can share your solution:
+Each field's error `<span>` is linked to its control with `aria-describedby`, and `aria-invalid` flips with the error state. Tests assert the relationship by resolving the control's `aria-describedby` id to the error element and checking its copy. Empty-submit, invalid-email, error-clears-on-correction, and valid-reset flows are all covered.
 
-1. Share your solution page in the **#finished-projects** channel of the [community](https://www.frontendmentor.io/community).
-2. Share on [X (formerly Twitter)](https://x.com/frontendmentor) and mention **@frontendmentor**, including the repo and live URLs in your post. We'd love to take a look at what you've built and help share it around.
-3. Share your solution on [LinkedIn](https://www.linkedin.com/company/frontend-mentor/).
-4. Blog about your experience building your project. Writing about your workflow, technical choices, and talking through your code is a brilliant way to reinforce what you've learned. Great platforms to write on are [dev.to](https://dev.to/), [Hashnode](https://hashnode.com/), and [CodeNewbie](https://community.codenewbie.org/).
+#### 7. End-to-end tests caught production-only bugs
 
-We provide templates to help you share your solution once you've submitted it on the platform. Please do edit them and include specific questions when you're looking for feedback.
+Two failures only appeared in the real browser against a production build:
 
-The more specific you are with your questions the more likely it is that another member of the community will give you feedback.
+- **SSR 500 on `/contact`** — Nitro externalized `zod`, and the generated SSR bundle referenced `.output/server/zod/v4/locales/index.js` while Nitro copied zod into `.output/server/node_modules/zod`. Adding `nitro.externals.inline: ["zod"]` bundled zod into the server output and fixed the production page.
+- **Strict-mode locator clash** — `getByRole("status")` matched both `NuxtRouteAnnouncer` (`role="status"`) and the form's success paragraph. Scoping the locator to the form keeps the route announcer intact and avoids brittle `.first()`/`.nth()` ordering.
 
-## Got feedback for us?
+Vitest with `happy-dom` could not catch either: the route announcer lives in the app shell and the SSR bug only exists in the Nitro production output.
 
-We love receiving feedback! We're always looking to improve our challenges and our platform. So if you have anything you'd like to mention, please email hi[at]frontendmentor[dot]io.
+#### 8. Vitest async validation needs `waitFor`, Playwright doesn't
 
-**Have fun building!** 🚀
+vee-validate validates asynchronously and debounces slightly, so `flushPromises()` alone raced the success message. `vi.waitFor` retries the callback until the DOM settles. In Playwright, web-first assertions (`toHaveValue`, `toContainText`, `toHaveAttribute`) already retry automatically — no timeouts or explicit waits needed. One Playwright caveat: `sr-only` error elements still have a 1px bounding box, so `toBeVisible()` is weak for visually hidden error states; assert `aria-invalid`, linked error text, or computed styles instead.
+
+### Testing
+
+```bash
+# Component tests (Vitest + happy-dom)
+npx vitest run
+
+# End-to-end tests (Playwright against a production Nuxt build)
+npx playwright install chromium   # once
+npx playwright test
+```
+
+- `test/nuxt/ContactSection.test.ts` — valid submit clears all fields and announces success; empty submit shows required errors for all fields; invalid email shows the format error while other fields stay valid; correcting the email clears the error without a new submit.
+- `tests/contact.spec.ts` — fills the form via accessible labels in a real browser, submits, asserts the form-scoped status message, and verifies every field resets to empty.
+- `test/nuxt/BaseHeader.test.ts` — mobile menu ARIA state, focus return on close, and closing on route change.
+
+### Continued development
+
+- **Fluid Tailwind CSS plugin** — migrate the hand-authored `--clamp-*` token pairs in `app/assets/css/main.css` to the `fluid-tailwindcss` plugin so fluid spacing and typography use its utility/theme API consistently and remove the custom plugin-variable plumbing.
+- **Ark UI / unstyled component library** — explore [Ark UI](https://ark-ui.com/) (`@ark-ui/vue`) or another unstyled/headless library (for example Reka UI) for interactive primitives such as navigation menus, dialogs, and future form controls. The goal is to keep Tailwind styling and design tokens while delegating focus management, keyboard interaction, and ARIA state to a tested machine, then refactor the custom mobile menu/director card patterns where it makes sense.
+- **More e2e coverage** — add Playwright journeys for the mobile menu (Escape, overlay click, focus return, route-change close), the About director card flip, and visible error states at the breakpoints; use the `sr-only` caveat above when asserting visibility.
+- **Automated accessibility checks** — add `axe` checks in CI alongside the existing semantic and keyboard tests.
+- **Contact submission backend** — connect the validated payload to a real endpoint with loading/error states and only reset after a successful request; keep the current reset behavior for the local demo.
+- **CI and deployment** — add a workflow running Vitest, Playwright, and the production build; deploy the Nitro output and replace the placeholder links/screenshots.
+- **Reduced-motion audit** — verify all transitions (mobile menu, overlay, card flip) respect `prefers-reduced-motion` across browsers and devices.
+
+### Useful resources
+
+- [Nuxt 4 docs](https://nuxt.com/docs/4.x/getting-started/introduction) — app directory structure, file-based routing, layouts, and `useHead`.
+- [Tailwind CSS 4 theme variables](https://tailwindcss.com/docs/theme) — `@theme`, `@utility`, and CSS-first configuration.
+- [`tailwind-clamp`](https://www.npmjs.com/package/tailwind-clamp) — fluid sizing pairs for spacing and typography.
+- [VeeValidate](https://vee-validate.logaretm.com/v4/) and [Zod](https://zod.dev/) — form state, schema validation, and typed inputs.
+- [Vue Test Utils](https://test-utils.vuejs.org/) and [Vitest](https://vitest.dev/) — component testing with `mountSuspended` and `vi.waitFor`.
+- [Playwright docs](https://playwright.dev/docs/intro) — locators, strict mode, web-first assertions, and trace viewer.
+- [Nuxt test utils](https://nuxt.com/docs/4.x/getting-started/testing) — Vitest and Playwright setup for Nuxt.
+- [WAI-ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/patterns/) — menu button, dialog, and form patterns.
+- [Nuxt Route Announcer](https://nuxt.com/docs/4.x/api/components/nuxt-route-announcer) — how Nuxt announces page changes to screen readers.
+- [Ark UI](https://ark-ui.com/) — unstyled, accessible UI primitives for the next iteration.
+- [web.dev: Learn Accessibility](https://web.dev/learn/accessibility/introduction) — a structured starting point beyond this project.
+
+### AI Collaboration
+
+**Tool:** [opencode](https://opencode.ai) (DeepSeek V4 Flash Free) as a paired mentor.
+
+**How I used it:**
+
+- **Concept coaching** — why dynamic `<component :is>` compiles `v-model` differently from a native input, how `resetForm` merges with initial values, and how Vitest vs Playwright wait strategies differ.
+- **Debugging loops** — traced the Playwright `locator.fill` timeout to a production SSR 500 (`zod` externalized by Nitro), then traced the next failure to a strict-mode clash between `NuxtRouteAnnouncer` and the form status message.
+- **Test design** — table-driven fixtures for fields and required selectors, `aria-describedby` association assertions, web-first locator scoping, and the reminder to verify tests fail when behavior regresses.
+- **Audits** — reviewed form reset behavior, schema/copy alignment with the challenge spec, accessible error wiring, and deployment readiness.
+
+**What worked:**
+
+- **Read the page snapshot before changing locators.** The Playwright error snapshot showed `500 Server Error`; the locator was never the problem.
+- **Reproduce in production mode.** Serving `.output/server/index.mjs` locally reproduced the SSR error outside Playwright and confirmed the `nitro.externals.inline` fix.
+- **Assert the user-visible contract.** Checking `element.value` caught the reset bug that state/attribute assertions missed; resolving `aria-describedby` caught association bugs that plain text assertions would miss.
+- **Small tests, shared tables.** Reusing the same `fields` fixture for filling, resetting, and error checks kept tests DRY and made the five-required-fields decision explicit.
+
+**What didn't:**
+
+- Pasting a sketch `it` block into an existing test without removing the first one — syntax error and duplicated mount. Copy steps, not structure.
+- Assuming a passing test proves the behavior — verify with a deliberate regression where it matters.
+- Using `getByRole("status")` without considering app-shell live regions.
+- Treating `toBeVisible()` as proof an `sr-only` error is visually shown.
+
+**Rule of thumb I'd keep:** treat AI output as a _hypothesis_. TypeScript, a production build, the DOM, and a real browser are the judges.
+
+## Author
+
+- Frontend Mentor - [@Yahyaball](https://www.frontendmentor.io/profile/Yahyaball)
