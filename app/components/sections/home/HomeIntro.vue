@@ -22,10 +22,12 @@
     <SvgoIcon
       name="icon:bg-pattern-home-2"
       class="absolute bottom-0 w-44.75 left-1/2 -translate-x-1/2 -z-10 pointer-events-none lg:translate-x-0 lg:right-0 lg:left-auto"
+      aria-hidden="true"
     />
     <SvgoIcon
       name="icon:bg-pattern-home-1"
-      class="absolute pointer-events-none -z-10 w-25 -left-20.5 -translate-x-1/2"
+      class="absolute pointer-events-none -z-10 w-25 breakout -grid-left-12.5 hidden lg:block"
+      aria-hidden="true"
     />
   </section>
 </template>

@@ -76,10 +76,12 @@ function onFormSubmit(event: Event) {
     <SvgoIcon
       name="icon:bg-pattern-contact-2"
       class="absolute -z-10 h-25 pointer-events-none breakout -grid-right-12.5 -bottom-12.5 md:bottom-0"
+      aria-hidden="true"
     />
     <SvgoIcon
       name="icon:bg-pattern-about-2-contact-1"
       class="absolute -z-10 h-25 pointer-events-none breakout -grid-left-12.5 top-0 hidden md:block"
+      aria-hidden="true"
     />
   </section>
 </template>
