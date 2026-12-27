@@ -11,7 +11,7 @@ const { handleSubmit, resetForm } = useForm<ContactInput>({
 });
 
 const validSubmit = handleSubmit(async () => {
-  resetForm({ values: { email: "" } });
+  resetForm();
   successMessage.value = "Your message has been submitted successfully.";
 });
 
